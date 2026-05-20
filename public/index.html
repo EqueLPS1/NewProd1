@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bitrix24 Partner Analyzer</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Аналитика партнеров Bitrix24</h1>
+    <p>Поиск партнеров и кейсов по отраслям и ключевым словам.</p>
+
+    <div class="controls">
+      <label>Отрасль
+        <select id="industry"><option value="">Все отрасли</option></select>
+      </label>
+      <label>Поиск
+        <input id="q" placeholder="Например: логистика, CRM, внедрение" />
+      </label>
+      <button id="search">Искать</button>
+    </div>
+
+    <p id="status">Загрузка...</p>
+    <section id="results"></section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "bitrix-partner-analyzer",
+  "version": "1.0.0",
+  "description": "Web app for analyzing Bitrix24 partners and cases",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0"
+  }
+}
